@@ -1,0 +1,1 @@
+trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv&mode=gun#%F0%9F%87%B8%F0%9F%87%A8%20Seychelles%2C%20Victoria%20%7C%20%5BBL%5D
