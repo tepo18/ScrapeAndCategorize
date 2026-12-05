@@ -1,4 +1,5 @@
 vless://015e6f7b-c6df-470a-a22d-62b8b9947a4d@77.42.77.66:32323?security=none&encryption=none&headerType=none&type=tcp#%F0%9D%97%9D%F0%9D%97%BC%F0%9D%97%B6%F0%9D%97%BB%20%E2%9E%A0%20%40Daily_Configs%20%F0%9F%AB%86
+vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.179:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-6b04608f.adhil.uk&type=tcp
 vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?&type=ws&headerType=none&host=sg2.encryzon.com&path=%2F#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
 vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?security=none&type=ws&path=%2F&host=sg2.encryzon.com#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
 vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?security=none&type=ws&path=%2F&host=sg2.encryzon.com&sni=support.zoom.us#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
