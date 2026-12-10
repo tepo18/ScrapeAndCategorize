@@ -1,6 +1,5 @@
 ss://739b8e9b-f1da-449a-8bfe-bf7b102b7751@iran.zanbor.de:443?type=tcp&encryption=none&security=reality&pbk=arLM5x4jH1TT05yUjirGNCSDK9pSscqHQWg3rqdKA3Y&fp=firefox&sni=bitcommand.com&sid=b1459712&spx=%2F#%E2%99%A5%20IRAN%20(ZANBOR)
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0=@107.151.141.97:443#Irancell💛@v2rayyng7
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwa1FTZS1PZG43VDdjYzAxaDg0eVhrUVpJbFhERXRKeg==@94.184.39.173:3131#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20SS%20%7C%203121
 ss://YWVzLTI1Ni1nY206M2RhMzBkMjQtZTM2Ni00YjA2LTljZjQtMWZhYTY4Y2VjZDNk@grm.thugiping.com:443#🇩🇪@IRAN_V2PING
 ss://YWVzLTI1Ni1nY206MGE4NmRjOTEtNjU4NS00NzE4LWE5ZjktMWQ3OWM1MDQwNGZl@grm.thugiping.com:443#🇩🇪@IRAN_V2PING
 trojan://0a86dc91-6585-4718-a9f9-1d79c50404fe@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
