@@ -78,7 +78,6 @@ trojan://OdgHycGphesfLmPMYolUF@172.238.229.254:14051?security=tls&headerType=non
 trojan://POORIARED@172.67.134.185:443?path=%2FeyJqdW5rIjoiVUl6eXhLZkkwUTJ3ZzkiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119%3Fed%3D2560&security=tls&fp=chrome&type=ws&sni=reDfRee8.REDFree8.ir#@Enzewa_Networkکانال‌عضوشوعزیز
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=0yh5fx0h24pv.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#
 trojan://Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ@ir8.jetpingnet.com:2104?mode=stream-up&path=/&security=tls&alpn=h2&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=dl.jetpingnet.com#♾️𝗝𝗼𝗶𝗻➠🆔️
-trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=%2Ftrojan-cf&allowInsecure=0#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://SvCfTrojanbcdd0a945ddc@[2606:4700:4408::ac40:9bd1]:443?path=/trojan-cf&security=tls&alpn=http/1.1&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar
 trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?path=/trojan-cf&security=tls&alpn=http/1.1&insecure=0&host=proxy.csctvawtfagent.com&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0#[25479]
@@ -88,7 +87,7 @@ trojan://TgTrWOUNeU@66.33.22.242:30797?security=reality&pbk=RJ0RY863D8N8ntZJhZ_7
 trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@NexGozar
 trojan://UX82473651@43.201.100.203:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=optimum-snapper.rooster465.autos#🔥Join+Telegram:@Farah_VPN🟣
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://UX82473651@63.178.198.94:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=pleased-albacore.rooster465.autos#🔥Join+Telegram:@Farah_VPN🟣
 trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#@NexGozar
 trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#@OutlineReleasedKey
@@ -126,7 +125,7 @@ trojan://cd27884b-c5af-34ec-b75f-8248077818fe@b.mg.us.cat77.cloud:5215#susanoovm
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20027?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#@VPsave
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20051?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#@AZARBAYJB1
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&fp=chrome&type=tcp&path=%2f#%f0%9f%87%ba%f0%9f%87%b8%20US%205
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&fp=chrome&type=tcp&path=%2f#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&fp=chrome&type=tcp&path=%2f#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://db266163-bcd8-4d17-bd11-89dc2d47fe71@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
 trojan://dba20dcb635e430fa4d3bfc303a149d2@blog.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com&type=tcp&headerType=none#🇩🇪All⁷
 trojan://dd2f25b4c70689de8bc0f7fa9d6591cb@202.181.103.246:1334?security=tls&insecure=1&headerType=none&type=tcp&allowInsecure=1&sni=www.nintendogames.net#Channel%20id%3A%40proxy_kafee%F0%9F%87%AF%F0%9F%87%B5
