@@ -1,0 +1,2 @@
+trojan://AH5ooSWrR_MBFh2gedqx8c0QrxnMF74J@78.40.209.234:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv#%F0%9F%87%B8%F0%9F%87%A8%20Seychelles%2C%20Victoria%20%7C%20%5BBL%5D
+trojan://qo3H1TMZdq3NyjyB8L5LwvwdaFCvu-2j@78.40.209.171:443?insecure=0&security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&authority=&serviceName=ajv&mode=gun#%F0%9F%87%B8%F0%9F%87%A8%20Seychelles%2C%20Victoria%20%7C%20%5BBL%5D
